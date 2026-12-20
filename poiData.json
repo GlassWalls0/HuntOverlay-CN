@@ -84,5 +84,13 @@
       "2": "SkyBlue",
       "3": "MediumPurple"
     }
+  },
+  "christmas_crate": {
+    "type": "christmas_crate",
+    "label": "圣诞货箱",
+    "categories": "christmas_crates",
+    "borderColor": "#6B0000",
+    "fillColor": "#FF2D2D",
+    "radius": 20
   }
 }
